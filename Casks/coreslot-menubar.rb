@@ -1,6 +1,6 @@
 cask "coreslot-menubar" do
-  version "0.2.3"
-  sha256 "3078c298e3f4da5f96e3f29aa49f5b468dc4d24c769f1a61732e41288c609cd1"
+  version "0.3.0"
+  sha256 "f2b6023c9540ab25b2d9c1f92208dd80316e13edddf0efa5fbf30ea9610ae5bc"
 
   url "https://github.com/core-slot/coreslot-menubar/releases/download/v#{version}/coreslot-menubar-#{version}.zip"
   name "coreslot"
