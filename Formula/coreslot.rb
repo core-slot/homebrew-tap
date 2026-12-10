@@ -1,7 +1,7 @@
 class Coreslot < Formula
   desc "Memory guard for the heavy commands of parallel coding agents"
   homepage "https://github.com/core-slot/coreslot"
-  version "0.18.1"
+  version "0.18.2"
   license "MIT"
 
   # The release's prebuilt archives; their sha256 values are those of the release's checksums.txt.
@@ -9,19 +9,19 @@ class Coreslot < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/core-slot/coreslot/releases/download/v0.18.1/coreslot_0.18.1_darwin_arm64.tar.gz"
-      sha256 "64521f3f22f2fe4160b87efdb291a1535dcd83fb822da672cab1829b65203698"
+      url "https://github.com/core-slot/coreslot/releases/download/v0.18.2/coreslot_0.18.2_darwin_arm64.tar.gz"
+      sha256 "44fefbc428e582ffc1974ae2076d67bc56dee89abaca003027e2511b80a5aed8"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/core-slot/coreslot/releases/download/v0.18.1/coreslot_0.18.1_linux_amd64.tar.gz"
-      sha256 "b1e89bdfa78392473e07137a474f6c654fc9e5887fda527718a7b86dcba10e43"
+      url "https://github.com/core-slot/coreslot/releases/download/v0.18.2/coreslot_0.18.2_linux_amd64.tar.gz"
+      sha256 "388d7d16d47edec5ba8c1c71acac41eb58947928c89b533142ce6f4052ab5e41"
     end
     on_arm do
-      url "https://github.com/core-slot/coreslot/releases/download/v0.18.1/coreslot_0.18.1_linux_arm64.tar.gz"
-      sha256 "20b9934cabc76452fe60430df403e76dc7d3028db9befcdb5d459a09eeefe680"
+      url "https://github.com/core-slot/coreslot/releases/download/v0.18.2/coreslot_0.18.2_linux_arm64.tar.gz"
+      sha256 "42ef2a1e22b48ed7e239bdc2fa355be3e4a54bb29fb3a8fd2b7ea4406c1745ff"
     end
   end
 
